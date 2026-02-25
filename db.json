@@ -1,0 +1,62 @@
+{
+  "attractions": [
+    {
+      "id": "1",
+      "name": "Montaña Rusa \"El Trueno\"",
+      "category": "Extrema",
+      "status": "open",
+      "shortDesc": "Siente la adrenalina en caídas verticales y giros de 360 grados.",
+      "fullDesc": "Diseñada para los más valientes, esta montaña rusa alcanza velocidades de hasta 100 km/h. ¡Atrévete a gritar!",
+      "image": "https://images.unsplash.com/photo-1513889959040-ccbd4171329b?auto=format&fit=crop&q=80&w=800"
+    },
+    {
+      "id": "2",
+      "name": "Carrusel de Ensueño",
+      "category": "Infantil",
+      "status": "open",
+      "shortDesc": "Un viaje clásico lleno de magia y luces para los más pequeños.",
+      "fullDesc": "Con figuras talladas a mano y música tradicional, el carrusel es el corazón nostálgico del parque.",
+      "image": "https://images.unsplash.com/photo-1544923405-f126830f305c?auto=format&fit=crop&q=80&w=800"
+    },
+    {
+      "id": "3",
+      "name": "Mansión del Terror",
+      "category": "Familiar",
+      "status": "closed",
+      "shortDesc": "Descubre los oscuros secretos que esconde esta mansión embrujada.",
+      "fullDesc": "Acompañado de efectos especiales y actores en vivo, vivirás una experiencia escalofriante (Recomendado +12).",
+      "image": "https://images.unsplash.com/photo-1505634459002-94ad3e768a4d?auto=format&fit=crop&q=80&w=800"
+    },
+    {
+      "id": "4",
+      "name": "Rueda Gigante",
+      "category": "Familiar",
+      "status": "open",
+      "shortDesc": "Disfruta de la mejor vista panorámica de toda la ciudad.",
+      "fullDesc": "Con cabinas privadas y aire acondicionado, es el lugar perfecto para un momento de paz y hermosas fotos.",
+      "image": "https://images.unsplash.com/photo-1473111586025-92c2aa274ea1?auto=format&fit=crop&q=80&w=800"
+    }
+  ],
+  "maquinas": [
+    {
+      "id": "102",
+      "id_personalizado": "MQ-002",
+      "nombreMaquina": "Copa de Agua",
+      "categoria": "acuatica",
+      "estado": "mantenimiento",
+      "alturaMinima": "110",
+      "tiempoEspera": "15",
+      "foto": "https://images.unsplash.com/photo-1505634459002-94ad3e768a4d?auto=format&fit=crop&q=80&w=800"
+    },
+    {
+      "id": "54fe",
+      "id_personalizado": "M-12212",
+      "nombreMaquina": "ArrancaVergas 4.0",
+      "categoria": "familiar",
+      "estado": "activa",
+      "alturaMinima": "200",
+      "tiempoEspera": "5",
+      "foto": "33"
+    }
+  ]
+}
